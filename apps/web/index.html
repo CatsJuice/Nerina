@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#09181e">
+<meta name="description" content="Nerina 实时 3D 玻璃水族箱。在雨夜窗边、庭院和暖灯书房里，挑选鱼群、布置灯光，观察鱼儿游动。">
+<title>Nerina · 玻璃水族箱</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<link rel="modulepreload" href="./src/aquarium.js">
+</head>
+<body>
+<main>
+  <canvas id="tank" tabindex="0" aria-label="3D 玻璃水族箱。拖动或用方向键旋转，滚动或按加减号缩放，按空格暂停。" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Space"></canvas>
+  <div class="veil"></div>
+  <header>
+    <div class="brand"><img src="./mark.svg" alt="">Nerina</div>
+    <nav aria-label="播放和视角">
+      <button id="pause" aria-label="暂停游动" title="暂停游动 (空格)"></button>
+      <button id="front" aria-label="正视 16:9" title="正视 16:9"></button>
+      <button id="full" aria-label="全屏观赏" title="全屏观赏 (F)"></button>
+      <button id="tune" aria-controls="panel" aria-expanded="false" aria-label="调节水族箱"></button>
+    </nav>
+  </header>
+  <nav id="presets" aria-label="场景预设"></nav>
+  <button id="exit" aria-label="退出全屏观赏" title="退出全屏观赏"></button>
+  <aside id="panel" aria-label="调节水族箱" hidden>
+    <div class="panel-head"><h1>水族箱</h1><button id="reset" title="恢复当前场景的默认参数">恢复预设</button><button id="close" aria-label="关闭设置"></button></div>
+    <nav id="tabs" aria-label="调节项目"></nav>
+    <div id="options"></div>
+    <footer><span id="population"></span><span id="fps"></span></footer>
+  </aside>
+  <div id="status" role="status"><span>正在打开水族箱…</span></div>
+  <noscript>请启用 JavaScript 来预览实时水族箱。</noscript>
+</main>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>

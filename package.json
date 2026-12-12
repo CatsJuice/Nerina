@@ -1,0 +1,12 @@
+{
+  "name": "nerina",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1 --directory apps/web",
+    "test": "node tools/check-web.mjs",
+    "export:web": "bash tools/export-web.sh",
+    "build:mac": "bash build.sh",
+    "test:mac": "./apps/macos/Tools/check.sh && ./apps/macos/Tools/motion-check.sh"
+  }
+}
